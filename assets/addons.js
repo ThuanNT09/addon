@@ -29,8 +29,8 @@ window.MCN = {
 			text: "Progression and endgame"
 		}
 	},
-	addons: [{
-/*		id: "mystical-agriculture",
+/*	addons: [{
+		id: "mystical-agriculture",
 		name: "Mystical Agriculture",
 		summary: "Grow essence crops that yield minerals, mob drops and rare resources.",
 		description: ["Mystical Agriculture adds a resource-generation system: mystical seeds, essence crops, special farmland and growth accelerators.", "Infusion and awakening altars, harvesters and other machines let you automate production."],
@@ -179,5 +179,5 @@ window.MCN = {
 		featured: false,
 		tags: ["Money"],
 		experimental: false
-	}*/]
+	}]*/
 };
