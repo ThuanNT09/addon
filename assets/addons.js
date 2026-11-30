@@ -179,5 +179,5 @@ window.MCN = {
 		featured: false,
 		tags: ["Money"],
 		experimental: false
-	}]
+	}*/]
 };
