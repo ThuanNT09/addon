@@ -2,7 +2,7 @@
    Fields: id, name, summary, description[], category, version, author, date (YYYY-MM-DD), download, cover (null = generated art),
    gallery[] (extra screenshots), featured, tags[], experimental */
 window.MCN = {
-	discord: "https://discord.gg/uXgJgdWtHj",
+	discord: "https://discord.gg/fXyzxDHM",
 	cats: {
 		Machines: {
 			icon: "bi-gear-wide-connected",
@@ -30,7 +30,7 @@ window.MCN = {
 		}
 	},
 	addons: [{
-		id: "mystical-agriculture",
+/*		id: "mystical-agriculture",
 		name: "Mystical Agriculture",
 		summary: "Grow essence crops that yield minerals, mob drops and rare resources.",
 		description: ["Mystical Agriculture adds a resource-generation system: mystical seeds, essence crops, special farmland and growth accelerators.", "Infusion and awakening altars, harvesters and other machines let you automate production."],
